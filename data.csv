@@ -1,0 +1,9 @@
+ID,Datum,Typ,Kategorie,Betrag,Beschreibung
+6,2025-09-02,Ausgabe,Investieren,0.0,
+7,2025-09-02,Ausgabe,Gehalt,10000.0,"Pour avoir de l'argent, il faut aussi depenser"
+8,2025-09-02,Einnahme,Benefice,25000.0,le monde appartient a l'homme patient
+9,2025-09-02,Ausgabe,Depense,5000.0,Depenses de la Famille
+10,2025-11-19,Einnahme,Schulden,1000.0,Je te le rendrai
+11,2025-11-19,Ausgabe,Gehalt,100000.0,Gehalt Zahlung
+12,2025-11-19,Ausgabe,Depense,200000.0,Renovieren um Geld zu machen
+13,2025-11-19,Ausgabe,Investieren,200000.0,Investieren um Geld zu machen
